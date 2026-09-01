@@ -1,0 +1,9 @@
+{
+  "pid": 30980,
+  "startedAt": 1788030880484,
+  "command": "dev",
+  "cwd": "C:/Users/jocia/OneDrive/Desktop/crm-panel",
+  "port": 3300,
+  "hostname": "::1",
+  "url": "http://[::1]:3300"
+}

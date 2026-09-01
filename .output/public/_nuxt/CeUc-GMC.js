@@ -1,0 +1,1 @@
+import{b as e,p as t,z as n}from"./DJ0_-ZrA.js";var r=e({__name:`index`,setup(e){return(e,r)=>(n(),t(`div`))}});export{r as default};
