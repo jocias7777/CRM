@@ -3,7 +3,7 @@
 /// <reference path="shared-app.config.d.ts" />
 /// <reference path="runtime-config.d.ts" />
 /// <reference path="../../node_modules/.pnpm/@nuxt+nitro-server@4.5.2_c8800ea3844864e58a4e790ad090679f/node_modules/@nuxt/nitro-server/dist/augments.d.mts" />
-/// <reference path="middleware.d.ts" />
+/// <reference path="nitro-middleware.d.ts" />
 /// <reference path="../schema/nuxt.schema.d.ts" />
 
 import type { RuntimeConfig } from 'nuxt/schema'

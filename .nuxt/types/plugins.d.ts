@@ -6,25 +6,31 @@ type Decorate<T extends Record<string, any>> = { [K in keyof T as K extends stri
 type InjectionType<A extends Plugin> = A extends {default: Plugin<infer T>} ? Decorate<T> : unknown
 
 type NuxtAppInjections = 
-  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/revive-payload.client.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/plugins/unhead.server.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/plugins/unhead.client.js")> &
-  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/router.js")> &
+  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/pages/runtime/plugins/router.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/browser-devtools-timing.client.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/dev-server-logs.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/navigation-repaint.client.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/check-outdated-build.client.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/revive-payload.server.js")> &
-  InjectionType<typeof import("../../node_modules/.pnpm/@nuxt+devtools@3.4.2_db0@0._8f8ebd91612a194923aa9c8b9b9c7e31/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.server.js")> &
-  InjectionType<typeof import("../../node_modules/.pnpm/@nuxt+devtools@3.4.2_db0@0._8f8ebd91612a194923aa9c8b9b9c7e31/node_modules/@nuxt/devtools/dist/runtime/plugins/devtools.client.js")> &
+  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/chunk-reload-crawler.client.js")> &
+  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/chunk-reload.client.js")> &
+  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/island-link-navigation.client.js")> &
+  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/pages/runtime/plugins/prefetch.client.js")> &
+  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/pages/runtime/plugins/check-if-page-unused.js")> &
   InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/warn.dev.server.js")> &
-  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/check-if-layout-used.js")>
+  InjectionType<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/plugins/check-if-layout-used.js")> &
+  InjectionType<typeof import("../../app/plugins/directives-LAPTOP-NI993KGR")> &
+  InjectionType<typeof import("../../app/plugins/directives")> &
+  InjectionType<typeof import("../../app/plugins/outlets.client-LAPTOP-NI993KGR")> &
+  InjectionType<typeof import("../../app/plugins/outlets.client")>
 
 declare module '#app' {
   interface NuxtApp extends NuxtAppInjections { }
 
   interface NuxtAppLiterals {
-    pluginName: 'vue-devtools-client' | 'nuxt:revive-payload:client' | 'nuxt:head' | 'nuxt:head' | 'nuxt:router' | 'nuxt:browser-devtools-timing' | 'nuxt:revive-payload:server' | 'nuxt:global-components' | 'nuxt:checkIfLayoutUsed'
+    pluginName: 'nuxt:head' | 'nuxt:head' | 'nuxt:router' | 'nuxt:browser-devtools-timing' | 'nuxt:revive-payload:server' | 'nuxt:chunk-reload-crawler' | 'nuxt:chunk-reload' | 'nuxt:island-link-navigation' | 'nuxt:global-components' | 'nuxt:prefetch' | 'nuxt:checkIfPageUnused' | 'nuxt:checkIfLayoutUsed'
   }
 }
 

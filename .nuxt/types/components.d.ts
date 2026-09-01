@@ -14,6 +14,132 @@ type HydrationStrategies = {
 type LazyComponent<T> = DefineComponent<HydrationStrategies, {}, {}, {}, {}, {}, {}, { hydrated: () => void }> & T
 
 interface _GlobalComponents {
+  DataExportLAPTOPNI993KGR: typeof import("../../app/components/data-export-LAPTOP-NI993KGR.vue")['default']
+  DataExport: typeof import("../../app/components/data-export.vue")['default']
+  DataFieldsLAPTOPNI993KGR: typeof import("../../app/components/data-fields-LAPTOP-NI993KGR.vue")['default']
+  DataFields: typeof import("../../app/components/data-fields.vue")['default']
+  DataImportLAPTOPNI993KGR: typeof import("../../app/components/data-import-LAPTOP-NI993KGR.vue")['default']
+  DataImport: typeof import("../../app/components/data-import.vue")['default']
+  DataRevisionsLAPTOPNI993KGR: typeof import("../../app/components/data-revisions-LAPTOP-NI993KGR.vue")['default']
+  DataRevisions: typeof import("../../app/components/data-revisions.vue")['default']
+  DisplayColorLAPTOPNI993KGR: typeof import("../../app/components/display-color-LAPTOP-NI993KGR.vue")['default']
+  DisplayColor: typeof import("../../app/components/display-color.vue")['default']
+  FieldSelectLAPTOPNI993KGR: typeof import("../../app/components/field-select-LAPTOP-NI993KGR.vue")['default']
+  FieldSelectMenuLAPTOPNI993KGR: typeof import("../../app/components/field-select-menu-LAPTOP-NI993KGR.vue")['default']
+  FieldSelectMenu: typeof import("../../app/components/field-select-menu.vue")['default']
+  FieldSelect: typeof import("../../app/components/field-select.vue")['default']
+  FolderPickerLAPTOPNI993KGR: typeof import("../../app/components/folder-picker-LAPTOP-NI993KGR.vue")['default']
+  FolderPickerListItemLAPTOPNI993KGR: typeof import("../../app/components/folder-picker-list-item-LAPTOP-NI993KGR.vue")['default']
+  FolderPickerListItem: typeof import("../../app/components/folder-picker-list-item.vue")['default']
+  FolderPicker: typeof import("../../app/components/folder-picker.vue")['default']
+  HeaderAction: typeof import("../../app/components/header-action.vue")['default']
+  HeaderBarLAPTOPNI993KGR: typeof import("../../app/components/header-bar-LAPTOP-NI993KGR.vue")['default']
+  HeaderBarActions: typeof import("../../app/components/header-bar-actions.vue")['default']
+  HeaderBar: typeof import("../../app/components/header-bar.vue")['default']
+  InputPasswordLAPTOPNI993KGR: typeof import("../../app/components/input-password-LAPTOP-NI993KGR.vue")['default']
+  InputPassword: typeof import("../../app/components/input-password.vue")['default']
+  LatencyIndicatorLAPTOPNI993KGR: typeof import("../../app/components/latency-indicator-LAPTOP-NI993KGR.vue")['default']
+  LatencyIndicator: typeof import("../../app/components/latency-indicator.vue")['default']
+  LayoutTabular: typeof import("../../app/components/layout-tabular.vue")['default']
+  LoginFormLAPTOPNI993KGR: typeof import("../../app/components/login-form-LAPTOP-NI993KGR.vue")['default']
+  LoginForm: typeof import("../../app/components/login-form.vue")['default']
+  ModuleBarAvatarLAPTOPNI993KGR: typeof import("../../app/components/module-bar-avatar-LAPTOP-NI993KGR.vue")['default']
+  ModuleBarAvatar: typeof import("../../app/components/module-bar-avatar.vue")['default']
+  ModuleBarLogo: typeof import("../../app/components/module-bar-logo.vue")['default']
+  ModuleBar: typeof import("../../app/components/module-bar.vue")['default']
+  ModuleNavigation: typeof import("../../app/components/module-navigation.vue")['default']
+  ModulePage: typeof import("../../app/components/module-page.vue")['default']
+  NotificationsPreviewLAPTOPNI993KGR: typeof import("../../app/components/notifications-preview-LAPTOP-NI993KGR.vue")['default']
+  NotificationsPreview: typeof import("../../app/components/notifications-preview.vue")['default']
+  PrivateView: typeof import("../../app/components/private-view.vue")['default']
+  ProjectInfo: typeof import("../../app/components/project-info.vue")['default']
+  PublicView: typeof import("../../app/components/public-view.vue")['default']
+  RevisionItemLAPTOPNI993KGR: typeof import("../../app/components/revision-item-LAPTOP-NI993KGR.vue")['default']
+  RevisionItem: typeof import("../../app/components/revision-item.vue")['default']
+  RevisionsDateGroupLAPTOPNI993KGR: typeof import("../../app/components/revisions-date-group-LAPTOP-NI993KGR.vue")['default']
+  RevisionsDateGroup: typeof import("../../app/components/revisions-date-group.vue")['default']
+  SearchFilter: typeof import("../../app/components/search-filter.vue")['default']
+  SearchInput: typeof import("../../app/components/search-input.vue")['default']
+  SidebarButtonLAPTOPNI993KGR: typeof import("../../app/components/sidebar-button-LAPTOP-NI993KGR.vue")['default']
+  SidebarButton: typeof import("../../app/components/sidebar-button.vue")['default']
+  SidebarDetailLAPTOPNI993KGR: typeof import("../../app/components/sidebar-detail-LAPTOP-NI993KGR.vue")['default']
+  SidebarDetailGroup: typeof import("../../app/components/sidebar-detail-group.vue")['default']
+  SidebarDetail: typeof import("../../app/components/sidebar-detail.vue")['default']
+  SidebarSection: typeof import("../../app/components/sidebar-section.vue")['default']
+  SystemFieldsLAPTOPNI993KGR: typeof import("../../app/components/system-fields-LAPTOP-NI993KGR.vue")['default']
+  SystemFields: typeof import("../../app/components/system-fields.vue")['default']
+  ExpandMethodsLAPTOPNI993KGR: typeof import("../../app/components/transition/expand-methods-LAPTOP-NI993KGR")['default']
+  ExpandMethods: typeof import("../../app/components/transition/expand-methods")['default']
+  TransitionBounce: typeof import("../../app/components/transition/transition-bounce.vue")['default']
+  TransitionDialog: typeof import("../../app/components/transition/transition-dialog.vue")['default']
+  TransitionExpandLAPTOPNI993KGR: typeof import("../../app/components/transition/transition-expand-LAPTOP-NI993KGR.vue")['default']
+  TransitionExpand: typeof import("../../app/components/transition/transition-expand.vue")['default']
+  VAvatarLAPTOPNI993KGR: typeof import("../../app/components/v-avatar-LAPTOP-NI993KGR.vue")['default']
+  VAvatar: typeof import("../../app/components/v-avatar.vue")['default']
+  VBadgeLAPTOPNI993KGR: typeof import("../../app/components/v-badge-LAPTOP-NI993KGR.vue")['default']
+  VBadge: typeof import("../../app/components/v-badge.vue")['default']
+  VBreadcrumb: typeof import("../../app/components/v-breadcrumb.vue")['default']
+  VButtonLAPTOPNI993KGR: typeof import("../../app/components/v-button-LAPTOP-NI993KGR.vue")['default']
+  VButton: typeof import("../../app/components/v-button.vue")['default']
+  VCardLAPTOPNI993KGR: typeof import("../../app/components/v-card-LAPTOP-NI993KGR.vue")['default']
+  VCardActionsLAPTOPNI993KGR: typeof import("../../app/components/v-card-actions-LAPTOP-NI993KGR.vue")['default']
+  VCardActions: typeof import("../../app/components/v-card-actions.vue")['default']
+  VCardText: typeof import("../../app/components/v-card-text.vue")['default']
+  VCardTitleLAPTOPNI993KGR: typeof import("../../app/components/v-card-title-LAPTOP-NI993KGR.vue")['default']
+  VCardTitle: typeof import("../../app/components/v-card-title.vue")['default']
+  VCard: typeof import("../../app/components/v-card.vue")['default']
+  VCheckboxLAPTOPNI993KGR: typeof import("../../app/components/v-checkbox-LAPTOP-NI993KGR.vue")['default']
+  VCheckbox: typeof import("../../app/components/v-checkbox.vue")['default']
+  VChipLAPTOPNI993KGR: typeof import("../../app/components/v-chip-LAPTOP-NI993KGR.vue")['default']
+  VChip: typeof import("../../app/components/v-chip.vue")['default']
+  VDetail: typeof import("../../app/components/v-detail.vue")['default']
+  VDialog: typeof import("../../app/components/v-dialog.vue")['default']
+  VDividerLAPTOPNI993KGR: typeof import("../../app/components/v-divider-LAPTOP-NI993KGR.vue")['default']
+  VDivider: typeof import("../../app/components/v-divider.vue")['default']
+  VHoverLAPTOPNI993KGR: typeof import("../../app/components/v-hover-LAPTOP-NI993KGR.vue")['default']
+  VHover: typeof import("../../app/components/v-hover.vue")['default']
+  VIcon: typeof import("../../app/components/v-icon.vue")['default']
+  VInput: typeof import("../../app/components/v-input.vue")['default']
+  VItemGroupLAPTOPNI993KGR: typeof import("../../app/components/v-item-group-LAPTOP-NI993KGR.vue")['default']
+  VItemGroup: typeof import("../../app/components/v-item-group.vue")['default']
+  VListLAPTOPNI993KGR: typeof import("../../app/components/v-list-LAPTOP-NI993KGR.vue")['default']
+  VListGroupLAPTOPNI993KGR: typeof import("../../app/components/v-list-group-LAPTOP-NI993KGR.vue")['default']
+  VListGroup: typeof import("../../app/components/v-list-group.vue")['default']
+  VListItemLAPTOPNI993KGR: typeof import("../../app/components/v-list-item-LAPTOP-NI993KGR.vue")['default']
+  VListItemContentLAPTOPNI993KGR: typeof import("../../app/components/v-list-item-content-LAPTOP-NI993KGR.vue")['default']
+  VListItemContent: typeof import("../../app/components/v-list-item-content.vue")['default']
+  VListItemIconLAPTOPNI993KGR: typeof import("../../app/components/v-list-item-icon-LAPTOP-NI993KGR.vue")['default']
+  VListItemIcon: typeof import("../../app/components/v-list-item-icon.vue")['default']
+  VListItem: typeof import("../../app/components/v-list-item.vue")['default']
+  VList: typeof import("../../app/components/v-list.vue")['default']
+  VMenuLAPTOPNI993KGR: typeof import("../../app/components/v-menu-LAPTOP-NI993KGR.vue")['default']
+  VMenu: typeof import("../../app/components/v-menu.vue")['default']
+  VNoticeLAPTOPNI993KGR: typeof import("../../app/components/v-notice-LAPTOP-NI993KGR.vue")['default']
+  VNotice: typeof import("../../app/components/v-notice.vue")['default']
+  VOverlayLAPTOPNI993KGR: typeof import("../../app/components/v-overlay-LAPTOP-NI993KGR.vue")['default']
+  VOverlay: typeof import("../../app/components/v-overlay.vue")['default']
+  VPagination: typeof import("../../app/components/v-pagination.vue")['default']
+  VProgressCircularLAPTOPNI993KGR: typeof import("../../app/components/v-progress-circular-LAPTOP-NI993KGR.vue")['default']
+  VProgressCircular: typeof import("../../app/components/v-progress-circular.vue")['default']
+  VProgressLinearLAPTOPNI993KGR: typeof import("../../app/components/v-progress-linear-LAPTOP-NI993KGR.vue")['default']
+  VProgressLinear: typeof import("../../app/components/v-progress-linear.vue")['default']
+  VRadioLAPTOPNI993KGR: typeof import("../../app/components/v-radio-LAPTOP-NI993KGR.vue")['default']
+  VRadio: typeof import("../../app/components/v-radio.vue")['default']
+  VRemoveLAPTOPNI993KGR: typeof import("../../app/components/v-remove-LAPTOP-NI993KGR.vue")['default']
+  VRemove: typeof import("../../app/components/v-remove.vue")['default']
+  VResizeable: typeof import("../../app/components/v-resizeable.vue")['default']
+  SelectListItemLAPTOPNI993KGR: typeof import("../../app/components/v-select/select-list-item-LAPTOP-NI993KGR.vue")['default']
+  SelectListItemGroupLAPTOPNI993KGR: typeof import("../../app/components/v-select/select-list-item-group-LAPTOP-NI993KGR.vue")['default']
+  SelectListItemGroup: typeof import("../../app/components/v-select/select-list-item-group.vue")['default']
+  SelectListItem: typeof import("../../app/components/v-select/select-list-item.vue")['default']
+  Types: typeof import("../../app/components/v-select/types")['default']
+  VSelect: typeof import("../../app/components/v-select/v-select.vue")['default']
+  TableHeader: typeof import("../../app/components/v-table/table-header.vue")['default']
+  TableRow: typeof import("../../app/components/v-table/table-row.vue")['default']
+  VTable: typeof import("../../app/components/v-table/v-table.vue")['default']
+  VTextOverflowLAPTOPNI993KGR: typeof import("../../app/components/v-text-overflow-LAPTOP-NI993KGR.vue")['default']
+  VTextOverflow: typeof import("../../app/components/v-text-overflow.vue")['default']
+  ValueNull: typeof import("../../app/components/value-null.vue")['default']
   NuxtWelcome: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/welcome.vue")['default']
   NuxtLayout: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-layout")['default']
   NuxtErrorBoundary: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']
@@ -27,7 +153,7 @@ interface _GlobalComponents {
   NuxtAnnouncer: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-announcer")['default']
   NuxtImg: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtImg']
   NuxtPicture: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtPicture']
-  NuxtPage: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/pages/runtime/page-placeholder")['default']
+  NuxtPage: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/pages/runtime/page")['default']
   NoScript: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['NoScript']
   Link: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['Link']
   Base: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['Base']
@@ -38,6 +164,132 @@ interface _GlobalComponents {
   Html: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['Html']
   Body: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['Body']
   NuxtIsland: typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-island")['default']
+  LazyDataExportLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/data-export-LAPTOP-NI993KGR.vue")['default']>
+  LazyDataExport: LazyComponent<typeof import("../../app/components/data-export.vue")['default']>
+  LazyDataFieldsLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/data-fields-LAPTOP-NI993KGR.vue")['default']>
+  LazyDataFields: LazyComponent<typeof import("../../app/components/data-fields.vue")['default']>
+  LazyDataImportLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/data-import-LAPTOP-NI993KGR.vue")['default']>
+  LazyDataImport: LazyComponent<typeof import("../../app/components/data-import.vue")['default']>
+  LazyDataRevisionsLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/data-revisions-LAPTOP-NI993KGR.vue")['default']>
+  LazyDataRevisions: LazyComponent<typeof import("../../app/components/data-revisions.vue")['default']>
+  LazyDisplayColorLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/display-color-LAPTOP-NI993KGR.vue")['default']>
+  LazyDisplayColor: LazyComponent<typeof import("../../app/components/display-color.vue")['default']>
+  LazyFieldSelectLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/field-select-LAPTOP-NI993KGR.vue")['default']>
+  LazyFieldSelectMenuLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/field-select-menu-LAPTOP-NI993KGR.vue")['default']>
+  LazyFieldSelectMenu: LazyComponent<typeof import("../../app/components/field-select-menu.vue")['default']>
+  LazyFieldSelect: LazyComponent<typeof import("../../app/components/field-select.vue")['default']>
+  LazyFolderPickerLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/folder-picker-LAPTOP-NI993KGR.vue")['default']>
+  LazyFolderPickerListItemLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/folder-picker-list-item-LAPTOP-NI993KGR.vue")['default']>
+  LazyFolderPickerListItem: LazyComponent<typeof import("../../app/components/folder-picker-list-item.vue")['default']>
+  LazyFolderPicker: LazyComponent<typeof import("../../app/components/folder-picker.vue")['default']>
+  LazyHeaderAction: LazyComponent<typeof import("../../app/components/header-action.vue")['default']>
+  LazyHeaderBarLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/header-bar-LAPTOP-NI993KGR.vue")['default']>
+  LazyHeaderBarActions: LazyComponent<typeof import("../../app/components/header-bar-actions.vue")['default']>
+  LazyHeaderBar: LazyComponent<typeof import("../../app/components/header-bar.vue")['default']>
+  LazyInputPasswordLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/input-password-LAPTOP-NI993KGR.vue")['default']>
+  LazyInputPassword: LazyComponent<typeof import("../../app/components/input-password.vue")['default']>
+  LazyLatencyIndicatorLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/latency-indicator-LAPTOP-NI993KGR.vue")['default']>
+  LazyLatencyIndicator: LazyComponent<typeof import("../../app/components/latency-indicator.vue")['default']>
+  LazyLayoutTabular: LazyComponent<typeof import("../../app/components/layout-tabular.vue")['default']>
+  LazyLoginFormLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/login-form-LAPTOP-NI993KGR.vue")['default']>
+  LazyLoginForm: LazyComponent<typeof import("../../app/components/login-form.vue")['default']>
+  LazyModuleBarAvatarLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/module-bar-avatar-LAPTOP-NI993KGR.vue")['default']>
+  LazyModuleBarAvatar: LazyComponent<typeof import("../../app/components/module-bar-avatar.vue")['default']>
+  LazyModuleBarLogo: LazyComponent<typeof import("../../app/components/module-bar-logo.vue")['default']>
+  LazyModuleBar: LazyComponent<typeof import("../../app/components/module-bar.vue")['default']>
+  LazyModuleNavigation: LazyComponent<typeof import("../../app/components/module-navigation.vue")['default']>
+  LazyModulePage: LazyComponent<typeof import("../../app/components/module-page.vue")['default']>
+  LazyNotificationsPreviewLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/notifications-preview-LAPTOP-NI993KGR.vue")['default']>
+  LazyNotificationsPreview: LazyComponent<typeof import("../../app/components/notifications-preview.vue")['default']>
+  LazyPrivateView: LazyComponent<typeof import("../../app/components/private-view.vue")['default']>
+  LazyProjectInfo: LazyComponent<typeof import("../../app/components/project-info.vue")['default']>
+  LazyPublicView: LazyComponent<typeof import("../../app/components/public-view.vue")['default']>
+  LazyRevisionItemLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/revision-item-LAPTOP-NI993KGR.vue")['default']>
+  LazyRevisionItem: LazyComponent<typeof import("../../app/components/revision-item.vue")['default']>
+  LazyRevisionsDateGroupLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/revisions-date-group-LAPTOP-NI993KGR.vue")['default']>
+  LazyRevisionsDateGroup: LazyComponent<typeof import("../../app/components/revisions-date-group.vue")['default']>
+  LazySearchFilter: LazyComponent<typeof import("../../app/components/search-filter.vue")['default']>
+  LazySearchInput: LazyComponent<typeof import("../../app/components/search-input.vue")['default']>
+  LazySidebarButtonLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/sidebar-button-LAPTOP-NI993KGR.vue")['default']>
+  LazySidebarButton: LazyComponent<typeof import("../../app/components/sidebar-button.vue")['default']>
+  LazySidebarDetailLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/sidebar-detail-LAPTOP-NI993KGR.vue")['default']>
+  LazySidebarDetailGroup: LazyComponent<typeof import("../../app/components/sidebar-detail-group.vue")['default']>
+  LazySidebarDetail: LazyComponent<typeof import("../../app/components/sidebar-detail.vue")['default']>
+  LazySidebarSection: LazyComponent<typeof import("../../app/components/sidebar-section.vue")['default']>
+  LazySystemFieldsLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/system-fields-LAPTOP-NI993KGR.vue")['default']>
+  LazySystemFields: LazyComponent<typeof import("../../app/components/system-fields.vue")['default']>
+  LazyExpandMethodsLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/transition/expand-methods-LAPTOP-NI993KGR")['default']>
+  LazyExpandMethods: LazyComponent<typeof import("../../app/components/transition/expand-methods")['default']>
+  LazyTransitionBounce: LazyComponent<typeof import("../../app/components/transition/transition-bounce.vue")['default']>
+  LazyTransitionDialog: LazyComponent<typeof import("../../app/components/transition/transition-dialog.vue")['default']>
+  LazyTransitionExpandLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/transition/transition-expand-LAPTOP-NI993KGR.vue")['default']>
+  LazyTransitionExpand: LazyComponent<typeof import("../../app/components/transition/transition-expand.vue")['default']>
+  LazyVAvatarLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-avatar-LAPTOP-NI993KGR.vue")['default']>
+  LazyVAvatar: LazyComponent<typeof import("../../app/components/v-avatar.vue")['default']>
+  LazyVBadgeLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-badge-LAPTOP-NI993KGR.vue")['default']>
+  LazyVBadge: LazyComponent<typeof import("../../app/components/v-badge.vue")['default']>
+  LazyVBreadcrumb: LazyComponent<typeof import("../../app/components/v-breadcrumb.vue")['default']>
+  LazyVButtonLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-button-LAPTOP-NI993KGR.vue")['default']>
+  LazyVButton: LazyComponent<typeof import("../../app/components/v-button.vue")['default']>
+  LazyVCardLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-card-LAPTOP-NI993KGR.vue")['default']>
+  LazyVCardActionsLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-card-actions-LAPTOP-NI993KGR.vue")['default']>
+  LazyVCardActions: LazyComponent<typeof import("../../app/components/v-card-actions.vue")['default']>
+  LazyVCardText: LazyComponent<typeof import("../../app/components/v-card-text.vue")['default']>
+  LazyVCardTitleLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-card-title-LAPTOP-NI993KGR.vue")['default']>
+  LazyVCardTitle: LazyComponent<typeof import("../../app/components/v-card-title.vue")['default']>
+  LazyVCard: LazyComponent<typeof import("../../app/components/v-card.vue")['default']>
+  LazyVCheckboxLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-checkbox-LAPTOP-NI993KGR.vue")['default']>
+  LazyVCheckbox: LazyComponent<typeof import("../../app/components/v-checkbox.vue")['default']>
+  LazyVChipLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-chip-LAPTOP-NI993KGR.vue")['default']>
+  LazyVChip: LazyComponent<typeof import("../../app/components/v-chip.vue")['default']>
+  LazyVDetail: LazyComponent<typeof import("../../app/components/v-detail.vue")['default']>
+  LazyVDialog: LazyComponent<typeof import("../../app/components/v-dialog.vue")['default']>
+  LazyVDividerLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-divider-LAPTOP-NI993KGR.vue")['default']>
+  LazyVDivider: LazyComponent<typeof import("../../app/components/v-divider.vue")['default']>
+  LazyVHoverLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-hover-LAPTOP-NI993KGR.vue")['default']>
+  LazyVHover: LazyComponent<typeof import("../../app/components/v-hover.vue")['default']>
+  LazyVIcon: LazyComponent<typeof import("../../app/components/v-icon.vue")['default']>
+  LazyVInput: LazyComponent<typeof import("../../app/components/v-input.vue")['default']>
+  LazyVItemGroupLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-item-group-LAPTOP-NI993KGR.vue")['default']>
+  LazyVItemGroup: LazyComponent<typeof import("../../app/components/v-item-group.vue")['default']>
+  LazyVListLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-list-LAPTOP-NI993KGR.vue")['default']>
+  LazyVListGroupLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-list-group-LAPTOP-NI993KGR.vue")['default']>
+  LazyVListGroup: LazyComponent<typeof import("../../app/components/v-list-group.vue")['default']>
+  LazyVListItemLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-list-item-LAPTOP-NI993KGR.vue")['default']>
+  LazyVListItemContentLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-list-item-content-LAPTOP-NI993KGR.vue")['default']>
+  LazyVListItemContent: LazyComponent<typeof import("../../app/components/v-list-item-content.vue")['default']>
+  LazyVListItemIconLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-list-item-icon-LAPTOP-NI993KGR.vue")['default']>
+  LazyVListItemIcon: LazyComponent<typeof import("../../app/components/v-list-item-icon.vue")['default']>
+  LazyVListItem: LazyComponent<typeof import("../../app/components/v-list-item.vue")['default']>
+  LazyVList: LazyComponent<typeof import("../../app/components/v-list.vue")['default']>
+  LazyVMenuLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-menu-LAPTOP-NI993KGR.vue")['default']>
+  LazyVMenu: LazyComponent<typeof import("../../app/components/v-menu.vue")['default']>
+  LazyVNoticeLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-notice-LAPTOP-NI993KGR.vue")['default']>
+  LazyVNotice: LazyComponent<typeof import("../../app/components/v-notice.vue")['default']>
+  LazyVOverlayLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-overlay-LAPTOP-NI993KGR.vue")['default']>
+  LazyVOverlay: LazyComponent<typeof import("../../app/components/v-overlay.vue")['default']>
+  LazyVPagination: LazyComponent<typeof import("../../app/components/v-pagination.vue")['default']>
+  LazyVProgressCircularLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-progress-circular-LAPTOP-NI993KGR.vue")['default']>
+  LazyVProgressCircular: LazyComponent<typeof import("../../app/components/v-progress-circular.vue")['default']>
+  LazyVProgressLinearLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-progress-linear-LAPTOP-NI993KGR.vue")['default']>
+  LazyVProgressLinear: LazyComponent<typeof import("../../app/components/v-progress-linear.vue")['default']>
+  LazyVRadioLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-radio-LAPTOP-NI993KGR.vue")['default']>
+  LazyVRadio: LazyComponent<typeof import("../../app/components/v-radio.vue")['default']>
+  LazyVRemoveLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-remove-LAPTOP-NI993KGR.vue")['default']>
+  LazyVRemove: LazyComponent<typeof import("../../app/components/v-remove.vue")['default']>
+  LazyVResizeable: LazyComponent<typeof import("../../app/components/v-resizeable.vue")['default']>
+  LazySelectListItemLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-select/select-list-item-LAPTOP-NI993KGR.vue")['default']>
+  LazySelectListItemGroupLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-select/select-list-item-group-LAPTOP-NI993KGR.vue")['default']>
+  LazySelectListItemGroup: LazyComponent<typeof import("../../app/components/v-select/select-list-item-group.vue")['default']>
+  LazySelectListItem: LazyComponent<typeof import("../../app/components/v-select/select-list-item.vue")['default']>
+  LazyTypes: LazyComponent<typeof import("../../app/components/v-select/types")['default']>
+  LazyVSelect: LazyComponent<typeof import("../../app/components/v-select/v-select.vue")['default']>
+  LazyTableHeader: LazyComponent<typeof import("../../app/components/v-table/table-header.vue")['default']>
+  LazyTableRow: LazyComponent<typeof import("../../app/components/v-table/table-row.vue")['default']>
+  LazyVTable: LazyComponent<typeof import("../../app/components/v-table/v-table.vue")['default']>
+  LazyVTextOverflowLAPTOPNI993KGR: LazyComponent<typeof import("../../app/components/v-text-overflow-LAPTOP-NI993KGR.vue")['default']>
+  LazyVTextOverflow: LazyComponent<typeof import("../../app/components/v-text-overflow.vue")['default']>
+  LazyValueNull: LazyComponent<typeof import("../../app/components/value-null.vue")['default']>
   LazyNuxtWelcome: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/welcome.vue")['default']>
   LazyNuxtLayout: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-layout")['default']>
   LazyNuxtErrorBoundary: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']>
@@ -51,7 +303,7 @@ interface _GlobalComponents {
   LazyNuxtAnnouncer: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-announcer")['default']>
   LazyNuxtImg: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtImg']>
   LazyNuxtPicture: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtPicture']>
-  LazyNuxtPage: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/pages/runtime/page-placeholder")['default']>
+  LazyNuxtPage: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/pages/runtime/page")['default']>
   LazyNoScript: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['NoScript']>
   LazyLink: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['Link']>
   LazyBase: LazyComponent<typeof import("../../node_modules/.pnpm/nuxt@4.5.2_@babel+plugin-sy_7ce7f73308e131e665cdfcfad9885816/node_modules/nuxt/dist/head/runtime/components")['Base']>

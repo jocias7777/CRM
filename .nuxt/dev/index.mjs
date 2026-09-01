@@ -2011,23 +2011,6 @@ async function errorHandler(error, event) {
   // H3 will handle fallback
 }
 
-const script = `
-if (!window.__NUXT_DEVTOOLS_TIME_METRIC__) {
-  Object.defineProperty(window, '__NUXT_DEVTOOLS_TIME_METRIC__', {
-    value: {},
-    enumerable: false,
-    configurable: true,
-  })
-}
-window.__NUXT_DEVTOOLS_TIME_METRIC__.appInit = Date.now()
-`;
-
-const _Vg2XF9bMo69DXde64gZryPmqUJZvPNdbQWfc4qDFDw = (function(nitro) {
-  nitro.hooks.hook("render:html", (htmlContext) => {
-    htmlContext.head.push(`<script>${script}<\/script>`);
-  });
-});
-
 //#region src/runtime/diagnostics.ts
 const ansi = (open, close) => (s) => `\x1B[${open}m${s}\x1B[${close}m`;
 const colors = {
@@ -2075,7 +2058,7 @@ const serverDiagnostics = /* #__PURE__ */ defineDiagnostics({
 	}
 });
 
-const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"}],"link":[],"style":[],"script":[],"noscript":[]};
+const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=1, viewport-fit=cover"},{"charset":"utf-8"},{"name":"format-detection","content":"telephone=no,date=no,address=no,email=no,url=no"},{"name":"color-scheme","content":"dark light"},{"name":"theme-color","content":"#017737"}],"link":[],"style":[],"script":[],"noscript":[],"title":"Loading…","titleTemplate":"%s · CRM","charset":"utf-8","viewport":"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=1, viewport-fit=cover"};
 
 const appRootTag = "div";
 
@@ -2168,8 +2151,7 @@ function onConsoleLog(callback) {
 }
 
 const plugins = [
-  _Vg2XF9bMo69DXde64gZryPmqUJZvPNdbQWfc4qDFDw,
-dev_server_logs_default,
+  dev_server_logs_default,
 _wH6JrtIxmaSoA8lCPWFnE9z4lQeXW6H5z3l5aymEQw
 ];
 
@@ -2342,7 +2324,7 @@ function exceedsMaxBytes(raw, maxBytes = MAX_ISLAND_BODY_BYTES) {
 	return Buffer.byteLength(raw, "utf8") > maxBytes;
 }
 
-const NUXT_PAYLOAD_INLINE = false;
+const NUXT_PAYLOAD_INLINE = true;
 const NUXT_RUNTIME_PAYLOAD_EXTRACTION = false;
 const NUXT_SSR_STREAMING = false;
 
@@ -2394,7 +2376,7 @@ function createSSRContext(event) {
 		url,
 		event,
 		runtimeConfig: useRuntimeConfig(event),
-		noSSR: event.context.nuxt?.noSSR || (false),
+		noSSR: true,
 		head: createHead(unheadOptions),
 		error: false,
 		nuxt: void 0,
@@ -2490,7 +2472,7 @@ const getSPARenderer = lazyCachedFunction(async () => {
 	};
 });
 function getRenderer(ssrContext) {
-	return ssrContext.noSSR ? getSPARenderer() : getSSRRenderer();
+	return getSPARenderer() ;
 }
 const getSSRStyles = lazyCachedFunction(() => Promise.resolve().then(function () { return styles$1; }).then((r) => r.default || r));
 
@@ -3150,7 +3132,7 @@ function renderPayloadJsonScript(opts) {
 		"type": "application/json",
 		"innerHTML": opts.data ? encodeForwardSlashes(stringify(opts.data, opts.ssrContext["~payloadReducers"])) : "",
 		"data-nuxt-data": appId,
-		"data-ssr": !(opts.ssrContext.noSSR)
+		"data-ssr": false
 	};
 	payload.id = "__NUXT_DATA__";
 	if (opts.src) payload["data-src"] = opts.src;
@@ -3227,7 +3209,7 @@ async function renderRoute(event, ssrError) {
 		getPayloadCacheKey(ssrContext.url);
 	}
 	const payloadURL = _PAYLOAD_EXTRACTION ? buildPayloadURL(ssrContext) : void 0;
-	const renderer = await getRenderer(ssrContext);
+	const renderer = await getRenderer();
 	const canStream = NUXT_SSR_STREAMING;
 	const renderRouteContext = {
 		canStream,

@@ -1,0 +1,21 @@
+@use 'base';
+@use 'colors';
+@use 'fonts';
+@use 'themes';
+@use 'variables';
+@use 'tooltip';
+@use 'type-styles';
+
+body.light {
+	@include themes.light;
+}
+
+body.dark {
+	@include themes.dark;
+}
+
+/* Nuxt mounts the app in #__nuxt; Directus uses #app / #root in its index.html */
+#__nuxt {
+	width: 100%;
+	height: 100%;
+}
